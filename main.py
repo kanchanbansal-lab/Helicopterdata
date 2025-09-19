@@ -1,4 +1,4 @@
 print("hallo welt")
-a= 4
-b=5
-print(int(a)-int(b))
+a = 5
+b = 5
+print(int(a)+int(b))
